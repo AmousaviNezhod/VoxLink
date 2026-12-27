@@ -14,3 +14,14 @@ local.properties
 *.aab
 *.idsig
 !releases/*.apk
+.kotlin/
+.cxx/
+*.keystore
+*.jks
+*.p12
+*.pem
+*.env
+.env*
+*password*.txt
+.robo-*/
+*.log
